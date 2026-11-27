@@ -1,0 +1,158 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Refactor existing CSS colors into custom properties on `:root`": [
+      {
+        "executionId": "4d04b05a-7d58-4756-b61f-c756edc049cd",
+        "chatSessionId": "sess_2a13b33f-ec73-46b0-8da1-d9defffb87e4",
+        "timestamp": 1795700618295
+      },
+      {
+        "executionId": "4d04b05a-7d58-4756-b61f-c756edc049cd",
+        "chatSessionId": "sess_2a13b33f-ec73-46b0-8da1-d9defffb87e4",
+        "timestamp": 1795700661607
+      }
+    ],
+    "2.1 Add the `[data-theme=\"dark\"]` override block immediately after the `:root` block, containing all dark-palette values from the CSS variable catalog in the design": [
+      {
+        "executionId": "1719791e-d55d-48c9-a50f-0cfce3a195ff",
+        "chatSessionId": "sess_64136519-610f-44e0-8dce-db994f37cd37",
+        "timestamp": 1795700672580
+      },
+      {
+        "executionId": "1719791e-d55d-48c9-a50f-0cfce3a195ff",
+        "chatSessionId": "sess_64136519-610f-44e0-8dce-db994f37cd37",
+        "timestamp": 1795700705758
+      }
+    ],
+    "2.2 Add `.theme-toggle` button styles using `var(--color-toggle-*)` variables so the button is visually styled in both themes": [
+      {
+        "executionId": "0b235e08-0a36-4274-a4c6-81e42b360a34",
+        "chatSessionId": "sess_31c27ad6-e5f9-49d7-8555-1e1038d8ac1c",
+        "timestamp": 1795700716746
+      },
+      {
+        "executionId": "0b235e08-0a36-4274-a4c6-81e42b360a34",
+        "chatSessionId": "sess_31c27ad6-e5f9-49d7-8555-1e1038d8ac1c",
+        "timestamp": 1795701672353
+      }
+    ],
+    "2. Add dark-theme palette and toggle button styles to `css/style.css`": [
+      {
+        "executionId": "0b235e08-0a36-4274-a4c6-81e42b360a34",
+        "chatSessionId": "sess_31c27ad6-e5f9-49d7-8555-1e1038d8ac1c",
+        "timestamp": 1795701672391
+      }
+    ],
+    "3.1 Add the `THEME_KEY` constant (`'expenses_theme'`) inside the IIFE alongside `STORAGE_KEY`": [
+      {
+        "executionId": "aecee9c4-ab11-406d-96e9-935ee2b2439c",
+        "chatSessionId": "sess_55084892-596d-4663-8318-384f3fb38e81",
+        "timestamp": 1795701683582
+      },
+      {
+        "executionId": "aecee9c4-ab11-406d-96e9-935ee2b2439c",
+        "chatSessionId": "sess_55084892-596d-4663-8318-384f3fb38e81",
+        "timestamp": 1795701767656
+      }
+    ],
+    "3.2 Implement `getSavedTheme()` — reads `THEME_KEY` from `localStorage`, returns `'dark'` only when the stored value is exactly `'dark'`, otherwise returns `'light'`; wraps the read in `try/catch` and returns `'light'` on error": [
+      {
+        "executionId": "b763aa1e-e46a-4b29-b124-3cfa8b4daefd",
+        "chatSessionId": "sess_724e991d-aa7e-438f-af5f-acde82b257ce",
+        "timestamp": 1795701780940
+      },
+      {
+        "executionId": "b763aa1e-e46a-4b29-b124-3cfa8b4daefd",
+        "chatSessionId": "sess_724e991d-aa7e-438f-af5f-acde82b257ce",
+        "timestamp": 1795701829119
+      }
+    ],
+    "3.4 Implement `saveTheme(theme)` — writes the given theme string to `localStorage` under `THEME_KEY`; wraps the write in `try/catch` and silently swallows errors (no extra UI)": [
+      {
+        "executionId": "218d3938-50ca-45d4-bdc3-bde44758c3df",
+        "chatSessionId": "sess_55070acf-fadd-4fa9-8fa6-a39b90fb67df",
+        "timestamp": 1795701842387
+      },
+      {
+        "executionId": "218d3938-50ca-45d4-bdc3-bde44758c3df",
+        "chatSessionId": "sess_55070acf-fadd-4fa9-8fa6-a39b90fb67df",
+        "timestamp": 1795701867384
+      }
+    ],
+    "3.6 Implement `applyTheme(theme)` — sets `data-theme=\"dark\"` on `document.documentElement` when `theme === 'dark'`, removes the attribute otherwise; updates the toggle button's `aria-label` (e.g., \"Switch to Light Mode\" / \"Switch to Dark Mode\") and `aria-pressed` (`\"true\"` / `\"false\"`); uses a null-guard for the button element so unit tests without the full DOM don't throw": [
+      {
+        "executionId": "fc780202-e05d-4485-adea-077c9940046f",
+        "chatSessionId": "sess_fc6ee85a-9730-4517-bfeb-47bdcf610d48",
+        "timestamp": 1795701881410
+      },
+      {
+        "executionId": "fc780202-e05d-4485-adea-077c9940046f",
+        "chatSessionId": "sess_fc6ee85a-9730-4517-bfeb-47bdcf610d48",
+        "timestamp": 1795702142036
+      }
+    ],
+    "3.8 Implement `toggleTheme()` — reads the current theme from `document.documentElement.getAttribute('data-theme')` (falling back to `'light'`), derives the opposite, calls `saveTheme(next)` then `applyTheme(next)`": [
+      {
+        "executionId": "32a4606c-9b13-4d19-b48a-bad1ad963eec",
+        "chatSessionId": "sess_68df6244-a2df-4357-819d-dcdc67954359",
+        "timestamp": 1795702156871
+      },
+      {
+        "executionId": "32a4606c-9b13-4d19-b48a-bad1ad963eec",
+        "chatSessionId": "sess_68df6244-a2df-4357-819d-dcdc67954359",
+        "timestamp": 1795702186026
+      }
+    ],
+    "3. Implement Theme_Manager functions in `js/app.js`": [
+      {
+        "executionId": "32a4606c-9b13-4d19-b48a-bad1ad963eec",
+        "chatSessionId": "sess_68df6244-a2df-4357-819d-dcdc67954359",
+        "timestamp": 1795702186065
+      }
+    ],
+    "5.1 Add the inline FOUC-prevention `<script>` block in `<head>` immediately after the `<link rel=\"stylesheet\">` tag": [
+      {
+        "executionId": "ec4ae23d-8d85-4fd0-9309-68bd8b986438",
+        "chatSessionId": "sess_d76236a7-b668-42ba-be7a-a77c554678c9",
+        "timestamp": 1795702200475
+      },
+      {
+        "executionId": "ec4ae23d-8d85-4fd0-9309-68bd8b986438",
+        "chatSessionId": "sess_d76236a7-b668-42ba-be7a-a77c554678c9",
+        "timestamp": 1795702229715
+      }
+    ],
+    "5.2 Add the toggle `<button>` as the last child of `<header>`, after `#balance-display`": [
+      {
+        "executionId": "4f6f9009-fa40-4b24-a68a-db4250b19d55",
+        "chatSessionId": "sess_fc850a9e-7ee5-4813-bfa5-6256ec5ea669",
+        "timestamp": 1795702245595
+      },
+      {
+        "executionId": "4f6f9009-fa40-4b24-a68a-db4250b19d55",
+        "chatSessionId": "sess_fc850a9e-7ee5-4813-bfa5-6256ec5ea669",
+        "timestamp": 1795702275913
+      }
+    ],
+    "5. Add toggle button markup and FOUC-prevention script to `index.html`": [
+      {
+        "executionId": "4f6f9009-fa40-4b24-a68a-db4250b19d55",
+        "chatSessionId": "sess_fc850a9e-7ee5-4813-bfa5-6256ec5ea669",
+        "timestamp": 1795702275951
+      }
+    ],
+    "6. Wire Theme_Manager into `init()` and attach the click listener in `js/app.js`": [
+      {
+        "executionId": "fa0d96a7-8647-4218-acd4-925af981c27f",
+        "chatSessionId": "sess_57db50d2-8ad9-4c73-ad3f-1966c3582042",
+        "timestamp": 1795702283112
+      },
+      {
+        "executionId": "fa0d96a7-8647-4218-acd4-925af981c27f",
+        "chatSessionId": "sess_57db50d2-8ad9-4c73-ad3f-1966c3582042",
+        "timestamp": 1795702323487
+      }
+    ]
+  }
+}

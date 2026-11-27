@@ -1,0 +1,93 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add the Sort_Control dropdown to `index.html`": [
+      {
+        "executionId": "962d8919-81e4-44ba-aad7-40792b72e628",
+        "chatSessionId": "sess_e5fceab3-55ee-4364-afcc-1bc5addaa78f",
+        "timestamp": 1795703267704
+      },
+      {
+        "executionId": "962d8919-81e4-44ba-aad7-40792b72e628",
+        "chatSessionId": "sess_e5fceab3-55ee-4364-afcc-1bc5addaa78f",
+        "timestamp": 1795703294516
+      }
+    ],
+    "1.2 Define sort constants in `js/app.js`": [
+      {
+        "executionId": "f74f6f5b-b74c-4afa-a4b4-ae2f4cc62a37",
+        "chatSessionId": "sess_f6da7e33-bdd3-421d-9df2-414c4000572a",
+        "timestamp": 1795703305129
+      },
+      {
+        "executionId": "f74f6f5b-b74c-4afa-a4b4-ae2f4cc62a37",
+        "chatSessionId": "sess_f6da7e33-bdd3-421d-9df2-414c4000572a",
+        "timestamp": 1795703332182
+      }
+    ],
+    "1. Add the sort control markup and constants": [
+      {
+        "executionId": "f74f6f5b-b74c-4afa-a4b4-ae2f4cc62a37",
+        "chatSessionId": "sess_f6da7e33-bdd3-421d-9df2-414c4000572a",
+        "timestamp": 1795703332224
+      }
+    ],
+    "2.1 Implement `getSavedSortOrder()` in `js/app.js`": [
+      {
+        "executionId": "de424628-09b3-448d-9b0b-3c67ffa1e89e",
+        "chatSessionId": "sess_80b5e95d-8cb7-4f81-b960-f611df253fb5",
+        "timestamp": 1795703346043
+      },
+      {
+        "executionId": "de424628-09b3-448d-9b0b-3c67ffa1e89e",
+        "chatSessionId": "sess_80b5e95d-8cb7-4f81-b960-f611df253fb5",
+        "timestamp": 1795704074369
+      }
+    ],
+    "2.2 Implement `saveSortOrder(mode)` in `js/app.js`": [
+      {
+        "executionId": "9a40ebbb-1ba7-4bf1-9bca-03568a755b11",
+        "chatSessionId": "sess_52ffafa8-593f-40a7-acf3-ddae95cfcc59",
+        "timestamp": 1795704082871
+      },
+      {
+        "executionId": "9a40ebbb-1ba7-4bf1-9bca-03568a755b11",
+        "chatSessionId": "sess_52ffafa8-593f-40a7-acf3-ddae95cfcc59",
+        "timestamp": 1795704102434
+      }
+    ],
+    "2. Implement sort persistence helpers": [
+      {
+        "executionId": "9a40ebbb-1ba7-4bf1-9bca-03568a755b11",
+        "chatSessionId": "sess_52ffafa8-593f-40a7-acf3-ddae95cfcc59",
+        "timestamp": 1795704102482
+      }
+    ],
+    "3.1 Implement `sortTransactions(txs, mode)` in `js/app.js`": [
+      {
+        "executionId": "ef759458-b4f3-4b02-a20a-c769f02b989d",
+        "chatSessionId": "sess_9604cd83-0498-4ccf-a2d6-0974af450f14",
+        "timestamp": 1795704110474
+      },
+      {
+        "executionId": "ef759458-b4f3-4b02-a20a-c769f02b989d",
+        "chatSessionId": "sess_9604cd83-0498-4ccf-a2d6-0974af450f14",
+        "timestamp": 1795704154001
+      }
+    ],
+    "3. Implement the pure sort function": [
+      {
+        "executionId": "ef759458-b4f3-4b02-a20a-c769f02b989d",
+        "chatSessionId": "sess_9604cd83-0498-4ccf-a2d6-0974af450f14",
+        "timestamp": 1795704154062
+      }
+    ],
+    "4.1 Update `renderAll()` in `js/app.js`": [
+      {
+        "executionId": "77e4343d-d8aa-47f4-b80f-eb0d71ce0fff",
+        "chatSessionId": "sess_fe169ec7-a18b-497a-a552-0bdcd6d06e1b",
+        "timestamp": 1795704168920
+      }
+    ]
+  }
+}
